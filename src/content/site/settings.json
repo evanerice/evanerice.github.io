@@ -35,8 +35,8 @@
       "surface": "#ffffff",
       "text": "#201d1a",
       "muted": "#7b7568",
-      "accent": "#311915",
-      "accent2": "#2f6f5e",
+      "accent": "#f9bdd6",
+      "accent2": "#0caeb3",
       "border": "#ddd6c9",
       "link": "#9a3b2e",
       "heading": "#201d1a"
@@ -63,7 +63,7 @@
       "layout": "top"
     },
     "home": {
-      "landing": "about"
+      "landing": "work"
     },
     "logo": {
       "mode": "none"
@@ -80,17 +80,17 @@
       "size": "medium",
       "gutter": "normal",
       "caption": "below",
-      "cardStyle": "card",
-      "captionDetail": "full",
+      "cardStyle": "bare",
+      "captionDetail": "minimal",
       "captionOverlay": "surface",
       "featureFirst": false,
-      "adaptiveSpans": false,
+      "adaptiveSpans": true,
       "click": "lightbox",
       "filters": false
     },
     "lightbox": {
       "transition": "fade",
-      "zoom": false
+      "zoom": true
     },
     "hero": {
       "enabled": true,
@@ -99,7 +99,7 @@
     },
     "footer": {
       "socials": true,
-      "credit": true
+      "credit": false
     },
     "favicon": {
       "mode": "initials"
